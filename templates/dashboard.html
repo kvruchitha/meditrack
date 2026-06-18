@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h1>MediTrack Dashboard</h1>
+
+<div class="card">
+    <h2>Total Equipment</h2>
+    <p>{{ total.total }}</p>
+</div>
+
+<div class="card">
+    <h2>Active Equipment</h2>
+    <p>{{ active.active }}</p>
+</div>
+
+<div class="card">
+    <h2>Under Maintenance</h2>
+    <p>{{ maintenance.maintenance }}</p>
+</div>
+
+<br>
+
+<a href="/">Back to Home</a>
+
+</body>
+</html>
